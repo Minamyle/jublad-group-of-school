@@ -346,6 +346,50 @@
   .copy-btn.done{background:#2ecc71}
   .prog-thanks{text-align:center;margin:44px auto 0;max-width:640px;font-family:'Great Vibes',cursive;font-size:clamp(1.7rem,3.5vw,2.3rem);color:var(--gold-light)}
 
+  /* ---------- Our Story facts ---------- */
+  .story-facts{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0 18px}
+  .story-facts div{flex:1 1 110px;text-align:center;padding:14px 10px;border-radius:14px;background:#f3e8fb;border-bottom:4px solid var(--gold)}
+  .story-facts b{display:block;font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--navy)}
+  .story-facts span{font-size:.8rem;color:#666;letter-spacing:1px;text-transform:uppercase}
+
+  /* ---------- Timeline "Read more" ---------- */
+  .t-card{text-align:left}
+  .t-card details{margin-top:10px}
+  .t-card summary{cursor:pointer;color:var(--navy-2);font-weight:600;font-size:.88rem;list-style:none;display:inline-flex;align-items:center;gap:6px}
+  .t-card summary::-webkit-details-marker{display:none}
+  .t-card summary::after{content:"▾";transition:transform .3s}
+  .t-card details[open] summary::after{transform:rotate(180deg)}
+  .t-card details[open] summary{margin-bottom:8px}
+  .t-card details p{margin-top:8px;animation:fadeUp .5s ease forwards;opacity:0;transform:translateY(8px)}
+
+  /* ---------- Our Commitment ---------- */
+  #commitment{background:linear-gradient(160deg,#fffaf0,#f7effd)}
+  .commit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;max-width:1100px;margin:auto}
+  .commit{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 8px 22px rgba(59,10,92,.08);
+    border-left:5px solid var(--gold);transition:transform .3s, box-shadow .3s}
+  .commit:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(59,10,92,.16)}
+  .commit span{flex:0 0 52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:linear-gradient(135deg,#f3e8fb,#fff3cd)}
+  .commit p{color:#444;line-height:1.6;font-size:.95rem}
+  .commit-quote{max-width:760px;margin:44px auto 0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--navy)}
+
+  /* ---------- Learning Beyond the Classroom ---------- */
+  #beyond{background:#fff}
+  .beyond{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center;max-width:1150px;margin:auto}
+  .beyond p{line-height:1.9;color:#444;margin-bottom:14px}
+  .beyond-photos{position:relative;height:420px}
+  .beyond-photos img{position:absolute;border-radius:18px;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.2);border:5px solid #fff;transition:transform .5s}
+  .beyond-photos img:first-child{top:0;left:0;width:75%;height:72%;transform:rotate(-3deg)}
+  .beyond-photos img:last-child{bottom:0;right:0;width:65%;height:58%;transform:rotate(4deg)}
+  .beyond-photos:hover img:first-child{transform:rotate(-1deg) translateY(-6px)}
+  .beyond-photos:hover img:last-child{transform:rotate(1deg) translateY(6px)}
+  .places{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 18px}
+  .places span{padding:8px 16px;border-radius:24px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;font-size:.88rem;font-weight:600}
+  @media(max-width:860px){.beyond{grid-template-columns:1fr}.beyond-photos{height:320px}}
+
+  /* ---------- Thank you lines ---------- */
+  .three-lines{display:flex;flex-direction:column;gap:4px;font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2.4vw,1.5rem);margin:10px 0 6px}
+  .three-lines span:nth-child(2){color:var(--gold-light)}
+
   #confetti{position:fixed;inset:0;pointer-events:none;z-index:1001}
 </style>
 </head>
@@ -454,7 +498,7 @@
   </div>
 </section>
 
-<!-- ================= ABOUT / PRINCIPAL ================= -->
+<!-- ================= ABOUT / PROPRIETRESS ================= -->
 <section id="about">
   <div class="section-title reveal"><h2>Our Story</h2><p>A message from our Proprietress</p><div class="line"></div></div>
   <div class="about">
@@ -474,26 +518,60 @@
 <section id="journey">
   <div class="section-title reveal"><h2>Our 20-Year Journey</h2><p>The milestones that shaped who we are</p><div class="line"></div></div>
   <div class="timeline">
-    <div class="t-item reveal"><div class="t-card"><div class="yr">2006</div><h4>The Beginning</h4><p>Our school opened its doors to its very first pupils, with a vision to nurture bright, confident young minds.</p></div></div>
-    <div class="t-item reveal"><div class="t-card"><div class="yr">2009</div><h4>Our First Graduates</h4><p>We proudly celebrated our very first graduating class, the first of many success stories.</p></div></div>
-    <div class="t-item reveal"><div class="t-card"><div class="yr">2012</div><h4>New Building &amp; Library</h4><p>We expanded our campus with new classrooms and a fully stocked library to spark a love of reading.</p></div></div>
-    <div class="t-item reveal"><div class="t-card"><div class="yr">2015</div><h4>Science &amp; ICT Labs</h4><p>Modern science and computer laboratories opened, bringing hands-on learning to every pupil.</p></div></div>
-    <div class="t-item reveal"><div class="t-card"><div class="yr">2018</div><h4>National Recognition</h4><p>Our pupils earned top honours at national competitions, putting our school on the map.</p></div></div>
-    <div class="t-item reveal"><div class="t-card"><div class="yr">2021</div><h4>Stronger Together</h4><p>Through challenging times, our community adapted, innovated and kept learning alive.</p></div></div>
-    <div class="t-item reveal"><div class="t-card"><div class="yr">2026</div><h4>20 Years of Excellence 🎉</h4><p>Today we celebrate two decades of growth, success and love, and look forward to an even brighter future.</p></div></div>
+    <div class="t-item reveal"><div class="t-card"><div class="yr">2006</div><h4>The Beginning</h4><p>Founded with just 59 pupils and about 15 teachers and staff, as a nursery and primary school.</p><details><summary>Read more</summary><p>From the very beginning, the vision was to provide children with quality education, proper guidance and an environment where they could develop academically, socially and morally.</p><p>With dedication, hard work and a commitment to making a difference in the lives of young people, Jublad began its journey towards becoming the institution it is today.</p></details></div></div>
+    <div class="t-item reveal"><div class="t-card"><div class="yr">2009</div><h4>A New Milestone</h4><p>Our primary school was approved and our first set of 13 pupils graduated.</p><details><summary>Read more</summary><p>The school also expanded its educational offerings to include secondary education, allowing it to provide a more continuous learning experience for its pupils.</p><p>This was an important period of growth and a reflection of the founder's determination to give more children access to quality education.</p></details></div></div>
+    <div class="t-item reveal"><div class="t-card"><div class="yr">2012</div><h4>Expansion &amp; Better Learning Facilities</h4><p>A second branch opened at a new location, alongside new Science and ICT laboratories.</p><details><summary>Read more</summary><p>As the school continued to grow, the need to reach more children and provide additional learning opportunities became increasingly important. The second branch operates under the same name and ownership.</p><p>The year also saw improvements to the school's learning facilities, giving pupils more opportunities for practical learning, experimentation and exposure to technology.</p></details></div></div>
+    <div class="t-item reveal"><div class="t-card"><div class="yr">2015</div><h4>Official Approval for Secondary Education</h4><p>Our secondary school was approved, including recognition for WAEC and NECO examinations.</p><details><summary>Read more</summary><p>Although the secondary section had been operating since 2009, this approval formally strengthened the school's position as an institution providing education from the early years through secondary school.</p><p>That same year, the school began presenting its students for these external examinations. Since then, the school has maintained a record of successful student performance.</p></details></div></div>
+    <div class="t-item reveal"><div class="t-card"><div class="yr">2018</div><h4>National Participation &amp; Recognition</h4><p>Our pupils competed nationally, including the Cowbell National Mathematics Competition and spelling bees.</p><details><summary>Read more</summary><p>Jublad continued to encourage pupils to look beyond the classroom and participate in activities that challenged their abilities.</p><p>These opportunities encouraged healthy competition, confidence, critical thinking and a greater appreciation for learning.</p></details></div></div>
+    <div class="t-item reveal"><div class="t-card"><div class="yr">2021</div><h4>Resilience &amp; Commitment</h4><p>Through changing times, Jublad remained committed to educating and nurturing young minds.</p><details><summary>Read more</summary><p>Like many growing educational institutions, the journey came with its share of financial, administrative and operational challenges.</p><p>However, through perseverance, dedication and the collective efforts of the school community, the vision continued to move forward.</p></details></div></div>
+    <div class="t-item reveal"><div class="t-card"><div class="yr">2026</div><h4>Twenty Years of Excellence! 🎉</h4><p>From 59 pupils to over 200 across two branches, with about 35 teachers and staff.</p><details><summary>Read more</summary><p>Today, Jublad Group of Schools provides nursery, primary and secondary education, with conducive classrooms, playgrounds, Biology, Physics and Chemistry laboratories, ICT facilities and a school clinic.</p><p>Our commitment goes beyond academic performance. We believe education should prepare children not only to succeed in examinations but also to become responsible, confident, disciplined and well-rounded individuals.</p><p>We look forward to reaching greater heights and continuing to raise generations of educated, capable and responsible individuals who will make meaningful contributions to Nigeria and the world.</p></details></div></div>
   </div>
+</section>
+
+<!-- ================= OUR COMMITMENT ================= -->
+<section id="commitment">
+  <div class="section-title reveal"><h2>Our Commitment</h2><p>At <span class="school-name">JUBLAD</span>, we are committed to:</p><div class="line"></div></div>
+  <div class="commit-grid">
+    <div class="commit reveal"><span>📚</span><p>Providing quality education and equal opportunities for learning.</p></div>
+    <div class="commit reveal"><span>🛡️</span><p>Creating a safe, supportive and stimulating learning environment.</p></div>
+    <div class="commit reveal"><span>💡</span><p>Encouraging academic excellence, creativity and independent thinking.</p></div>
+    <div class="commit reveal"><span>🤲</span><p>Instilling discipline, honesty, integrity and respect for others.</p></div>
+    <div class="commit reveal"><span>🌟</span><p>Developing leadership skills, confidence and a sense of responsibility.</p></div>
+    <div class="commit reveal"><span>🎨</span><p>Recognising and nurturing the individual talents and abilities of every child.</p></div>
+    <div class="commit reveal"><span>🧩</span><p>Encouraging curiosity, teamwork, innovation and problem-solving.</p></div>
+    <div class="commit reveal"><span>💜</span><p>Promoting good character, compassion and respect for diversity.</p></div>
+    <div class="commit reveal"><span>🇳🇬</span><p>Preparing pupils to become responsible citizens and productive members of society.</p></div>
+  </div>
+  <p class="commit-quote reveal">“At Jublad, we are not just educating children; we are helping to shape the individuals they will become.”</p>
 </section>
 
 <!-- ================= ACHIEVEMENTS ================= -->
 <section id="achievements">
   <div class="section-title reveal"><h2>Our Proud Achievements</h2><p>Milestones our pupils, teachers and parents made possible</p><div class="line"></div></div>
   <div class="ach-grid">
-    <div class="ach reveal"><img src="images/results/result-06.jpeg" alt="WASSCE 2021 result showing straight A1 grades (candidate details blurred)" style="object-position:center 70%"><div class="body"><span class="tag">🎓 Academics</span><h3>Outstanding Exam Results</h3><p>Year after year, our pupils achieve excellent results in national examinations, with many earning distinctions.</p></div></div>
+    <div class="ach reveal"><img src="images/results/result-06.jpeg" alt="WASSCE 2021 result showing straight A1 grades (candidate details blurred)" style="object-position:center 70%"><div class="body"><span class="tag">🎓 Academics</span><h3>Outstanding Exam Results</h3><p>Since 2015, our students have sat WAEC and NECO examinations, maintaining a strong record of success with many A1 distinctions.</p></div></div>
     <div class="ach reveal"><img src="images/inter-house-sport/sport-01.jpeg" alt="Inter-House Sports"><div class="body"><span class="tag">⚽ Sports</span><h3>Inter-School Sports Champions</h3><p>Our athletes have brought home trophies in football, athletics and more, showing true teamwork and spirit.</p></div></div>
     <div class="ach reveal"><img src="images/careerday/careerday-01.jpeg" alt="Pupils dressed in their dream careers on Career Day"><div class="body"><span class="tag">👩‍⚕️ Career Day</span><h3>Career Day</h3><p>Future doctors, pilots, engineers and more! Our pupils dress up as their dream careers and discover the many paths their talents can take them.</p></div></div>
     <div class="ach reveal"><img src="images/culturalday/culturalday-04.jpeg" alt="Pupils performing a traditional dance on Cultural Day"><div class="body"><span class="tag">🎭 Arts</span><h3>Cultural &amp; Drama Excellence</h3><p>From colourful cultural days to stunning drama productions, our pupils shine on every stage.</p></div></div>
     <div class="ach reveal"><img src="images/graduationday/graduation-01.jpeg" alt="Graduates holding their certificates" style="object-position:center 25%"><div class="body"><span class="tag">🎓 Graduation</span><h3>Graduation Day</h3><p>Proud moments, bright smiles and well-earned certificates. Each year we celebrate our graduates as they step confidently into the next chapter.</p></div></div>
-    <div class="ach reveal"><img src="images/excursion/excursion-05.jpeg" alt="Pupils on an educational excursion"><div class="body"><span class="tag">🚌 Excursion</span><h3>Educational Excursions</h3><p>Our pupils learn beyond the classroom, exploring museums, parks and places of interest that bring their lessons to life.</p></div></div>
+    <div class="ach reveal"><img src="images/excursion/excursion-05.jpeg" alt="Pupils on an educational excursion"><div class="body"><span class="tag">🚌 Excursion</span><h3>Educational Excursions</h3><p>From the National Museum to zoos, amusement parks and resorts, our pupils learn beyond the classroom and create lasting memories.</p></div></div>
+  </div>
+</section>
+
+<!-- ================= LEARNING BEYOND THE CLASSROOM ================= -->
+<section id="beyond">
+  <div class="section-title reveal"><h2>Learning Beyond the Classroom</h2><p>Education is not limited to four walls</p><div class="line"></div></div>
+  <div class="beyond">
+    <div class="beyond-photos reveal">
+      <img src="images/excursion/excursion-03.jpeg" alt="Pupils on an excursion" loading="lazy">
+      <img src="images/excursion/excursion-15.jpeg" alt="Pupils enjoying a water park" loading="lazy">
+    </div>
+    <div class="reveal">
+      <p>At <span class="school-name">JUBLAD</span>, we believe some of the most memorable learning experiences happen when children have the opportunity to explore the world around them.</p>
+      <p>Over the years, our pupils have enjoyed educational and recreational excursions to places such as:</p>
+      <div class="places"><span>🏛️ National Museum</span><span>🎢 Amusement parks</span><span>🦁 Zoos</span><span>🏖️ Resorts</span><span>🗺️ &amp; more</span></div>
+      <p>These outings give pupils the chance to discover new things, experience different environments and create lasting memories with their classmates and teachers. Excursions remain an important part of our commitment to making learning engaging, practical and enjoyable.</p>
+    </div>
   </div>
 </section>
 
@@ -566,8 +644,9 @@
 <section id="thanks">
   <div class="reveal">
     <h2>Thank You, Parents!</h2>
-    <div class="script">Here's to the next 20 years 🥂</div>
-    <p>None of this would be possible without your trust, love and support. Together, we have built something truly special. Join us as we celebrate this golden milestone!</p>
+    <p class="three-lines"><span>Twenty years of learning.</span><span>Twenty years of growth.</span><span>Twenty years of shaping the future.</span></p>
+    <div class="script">Here's to many more years of excellence! 🥂</div>
+    <p>None of this would be possible without your trust, love and support. Join us as we celebrate this remarkable milestone!</p>
     <button class="btn" id="celebrateBtn">🎊 Celebrate With Us!</button>
   </div>
 </section>
@@ -619,7 +698,7 @@ sparkle('welcomeSparkles', 40, false);
 sparkle('heroSparkles', 36, true);
 
 /* ---------- Stagger cards & photos as they appear ---------- */
-document.querySelectorAll('.stats-grid, .ach-grid, .gallery, .creative-grid, .prog-grid').forEach(g =>
+document.querySelectorAll('.stats-grid, .ach-grid, .gallery, .creative-grid, .prog-grid, .commit-grid').forEach(g =>
   [...g.children].forEach((c, k) => c.style.transitionDelay = (k % 3) * .15 + 's'));
 
 /* ---------- Placeholder images (shown until you add the real file) ---------- */
