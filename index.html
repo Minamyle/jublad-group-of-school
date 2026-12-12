@@ -8,8 +8,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
   :root{
-    --gold:#d4a017; --gold-light:#f5d76e; --navy:#3b0a5c; --navy-2:#6a1b9a;
-    --cream:#fffaf0; --rose:#e85d75; --text:#2b2b2b;
+    --gold:#d4a017; --gold-light:#f5d76e; --navy:#6a1fb0; --navy-2:#9d4edd;
+    --cream:#fffaf0; --rose:#e85d75; --text:#1a1a1a;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -19,7 +19,7 @@
   section{padding:90px 6%}
   .section-title{text-align:center;margin-bottom:50px}
   .section-title h2{font-size:clamp(2rem,4vw,3rem);color:var(--navy)}
-  .section-title p{color:#666;margin-top:10px}
+  .section-title p{color:#3a3a3a;margin-top:10px}
   .section-title .line{width:90px;height:4px;background:linear-gradient(90deg,var(--gold),var(--rose));margin:16px auto 0;border-radius:4px}
 
   /* ---------- Welcome screen ---------- */
@@ -39,7 +39,7 @@
   /* ---------- Nav ---------- */
   nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:14px 6%;
     transition:background .3s, box-shadow .3s}
-  nav.scrolled{background:rgba(59,10,92,.95);box-shadow:0 4px 20px rgba(0,0,0,.2)}
+  nav.scrolled{background:rgba(106,31,176,.95);box-shadow:0 4px 20px rgba(0,0,0,.2)}
   nav .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:600}
   nav .logo img{width:48px;height:48px;border-radius:50%;object-fit:contain;background:#fff;padding:3px;border:2px solid var(--gold)}
   nav ul{display:flex;gap:26px;list-style:none}
@@ -55,7 +55,7 @@
   /* ---------- Hero ---------- */
   #home{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding-top:120px;overflow:hidden}
   #home .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:zoom 20s ease-in-out infinite alternate}
-  #home::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(59,10,92,.75),rgba(59,10,92,.55) 50%,rgba(59,10,92,.9));z-index:-1}
+  #home::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(106,31,176,.55),rgba(106,31,176,.3) 50%,rgba(106,31,176,.7));z-index:-1}
   @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
   .hero-badge{display:inline-block;padding:8px 22px;border:1px solid var(--gold-light);border-radius:30px;color:var(--gold-light);letter-spacing:3px;font-size:.85rem;margin-bottom:20px}
   #home h1{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.15}
@@ -79,7 +79,7 @@
   .about .photo img{border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.2);width:100%;aspect-ratio:4/5;object-fit:cover}
   .about .photo::after{content:"";position:absolute;inset:20px -20px -20px 20px;border:3px solid var(--gold);border-radius:20px;z-index:-1}
   .about h3{font-size:2rem;color:var(--navy);margin-bottom:16px}
-  .about p{line-height:1.9;margin-bottom:14px;color:#444}
+  .about p{line-height:1.9;margin-bottom:14px;color:#222}
   .signature{font-family:'Great Vibes',cursive;font-size:2.2rem;color:var(--gold)}
   @media(max-width:860px){.about{grid-template-columns:1fr}}
 
@@ -96,7 +96,7 @@
   .t-card{background:var(--cream);border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
   .t-card .yr{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--gold);font-weight:800}
   .t-card h4{color:var(--navy);margin:4px 0 8px;font-size:1.1rem}
-  .t-card p{color:#555;font-size:.95rem;line-height:1.7}
+  .t-card p{color:#2e2e2e;font-size:.95rem;line-height:1.7}
   @media(max-width:760px){
     .timeline::before{left:18px}
     .t-item,.t-item:nth-child(even){width:100%;left:0;text-align:left;padding:15px 0 15px 50px}
@@ -111,7 +111,7 @@
   .ach .body{padding:22px}
   .ach .tag{display:inline-block;font-size:.75rem;font-weight:600;padding:4px 12px;border-radius:20px;background:#fff3cd;color:#8a6500;margin-bottom:10px}
   .ach h3{color:var(--navy);font-size:1.25rem;margin-bottom:8px}
-  .ach p{color:#555;font-size:.93rem;line-height:1.7}
+  .ach p{color:#2e2e2e;font-size:.93rem;line-height:1.7}
 
   /* ---------- Gallery ---------- */
   #gallery{background:#fff}
@@ -134,7 +134,8 @@
   .msg{position:absolute;inset:0;text-align:center;opacity:0;transition:opacity .8s;pointer-events:none}
   .msg.active{opacity:1;pointer-events:auto}
   .msg img{width:90px;height:90px;border-radius:50%;object-fit:cover;margin:0 auto 18px;border:4px solid var(--gold)}
-  .msg blockquote{font-size:1.15rem;font-style:italic;line-height:1.8;color:#444}
+  .msg-ico{width:90px;height:90px;border-radius:50%;margin:0 auto 18px;border:4px solid var(--gold);display:grid;place-items:center;font-size:2.6rem;background:linear-gradient(135deg,#f3e8fb,#fff3cd)}
+  .msg blockquote{font-size:1.15rem;font-style:italic;line-height:1.8;color:#222}
   .msg cite{display:block;margin-top:14px;font-weight:600;color:var(--navy);font-style:normal}
   .dots{display:flex;gap:10px;justify-content:center;margin-top:20px}
   .dots button{width:12px;height:12px;border-radius:50%;border:none;background:#ccc;cursor:pointer}
@@ -145,7 +146,7 @@
   #thanks h2{font-size:clamp(2rem,5vw,3.4rem);color:var(--gold-light)}
   #thanks .script{font-family:'Great Vibes',cursive;font-size:clamp(1.8rem,4vw,2.8rem);margin:10px 0 20px}
   #thanks p{max-width:700px;margin:0 auto 30px;line-height:1.9;opacity:.9}
-  footer{background:#2a0742;color:#aab;text-align:center;padding:26px;font-size:.88rem}
+  footer{background:#5a189a;color:#efe3ff;text-align:center;padding:26px;font-size:.88rem}
 
   /* ---------- Music button ---------- */
   #musicBtn{position:fixed;bottom:24px;right:24px;z-index:500;width:60px;height:60px;border-radius:50%;border:none;cursor:pointer;font-size:1.6rem;
@@ -262,21 +263,21 @@
   /* ---------- Creative Arts & Innovations ---------- */
   #creative{position:relative;overflow:hidden;background:linear-gradient(160deg,#f7effd 0%,#fffaf0 60%,#fdf3e1 100%)}
   #creative > *:not(.floaters){position:relative;z-index:1}
-  .creative-intro{max-width:760px;margin:-20px auto 26px;text-align:center;line-height:1.9;color:#444}
+  .creative-intro{max-width:760px;margin:-20px auto 26px;text-align:center;line-height:1.9;color:#222}
   .creative-pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:44px}
   .creative-pills span{padding:9px 20px;border-radius:30px;background:#fff;color:var(--navy);font-weight:600;font-size:.9rem;
     border:2px solid transparent;background-image:linear-gradient(#fff,#fff),linear-gradient(135deg,var(--navy-2),var(--gold));
-    background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 6px 18px rgba(59,10,92,.1);transition:transform .3s}
+    background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 6px 18px rgba(106,31,176,.1);transition:transform .3s}
   .creative-pills span:hover{transform:translateY(-4px) rotate(-2deg)}
   .creative-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));grid-auto-flow:dense;gap:16px}
-  .creative-grid figure{position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;box-shadow:0 10px 26px rgba(59,10,92,.15)}
+  .creative-grid figure{position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;box-shadow:0 10px 26px rgba(106,31,176,.15)}
   .creative-grid figure:nth-child(1){grid-column:span 2;grid-row:span 2}
   .creative-grid figure:nth-child(7){grid-column:span 2}
   .creative-grid figure:nth-child(1), .creative-grid figure:nth-child(7){aspect-ratio:auto}
   .creative-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s, filter .6s}
   .creative-grid figure:hover img{transform:scale(1.08) rotate(.6deg);filter:saturate(1.2)}
   .creative-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;color:#fff;font-size:.88rem;
-    background:linear-gradient(transparent,rgba(59,10,92,.85));transform:translateY(100%);transition:transform .35s}
+    background:linear-gradient(transparent,rgba(106,31,176,.85));transform:translateY(100%);transition:transform .35s}
   .creative-grid figure:hover figcaption{transform:none}
   .creative-grid figure::after{content:"";position:absolute;inset:0;border:3px solid var(--gold-light);border-radius:16px;opacity:0;transition:opacity .35s}
   .creative-grid figure:hover::after{opacity:1}
@@ -322,14 +323,14 @@
   .day.today{border:2px solid #7CFFB2}
   .day.today .day-badge{display:block;background:#2ecc71;color:#fff}
   .day.today .day-badge::before{content:"● TODAY"}
-  .day.past{opacity:.55}
+  .day.past{opacity:.85}
   .day.past .day-badge{display:block;background:rgba(255,255,255,.25);color:#fff}
   .day.past .day-badge::before{content:"✓ DONE"}
 
   .prog-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;max-width:1150px;margin:50px auto 0}
   .info-card{background:#fff;color:var(--text);border-radius:22px;padding:28px;box-shadow:0 18px 40px rgba(0,0,0,.25);border-top:6px solid var(--gold)}
   .info-card h3{color:var(--navy);font-size:1.45rem;margin-bottom:8px}
-  .info-sub{color:#666;font-size:.92rem;line-height:1.7;margin-bottom:18px}
+  .info-sub{color:#3a3a3a;font-size:.92rem;line-height:1.7;margin-bottom:18px}
   .fee{display:flex;justify-content:space-between;align-items:center;padding:13px 4px;border-bottom:1px dashed #ddd;gap:12px}
   .fee b{font-size:1.15rem;color:var(--navy);white-space:nowrap}
   .fee.total{border:none;margin-top:10px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;font-weight:600}
@@ -350,7 +351,7 @@
   .story-facts{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0 18px}
   .story-facts div{flex:1 1 110px;text-align:center;padding:14px 10px;border-radius:14px;background:#f3e8fb;border-bottom:4px solid var(--gold)}
   .story-facts b{display:block;font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--navy)}
-  .story-facts span{font-size:.8rem;color:#666;letter-spacing:1px;text-transform:uppercase}
+  .story-facts span{font-size:.8rem;color:#3a3a3a;letter-spacing:1px;text-transform:uppercase}
 
   /* ---------- Timeline "Read more" ---------- */
   .t-card{text-align:left}
@@ -365,17 +366,17 @@
   /* ---------- Our Commitment ---------- */
   #commitment{background:linear-gradient(160deg,#fffaf0,#f7effd)}
   .commit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;max-width:1100px;margin:auto}
-  .commit{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 8px 22px rgba(59,10,92,.08);
+  .commit{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 8px 22px rgba(106,31,176,.08);
     border-left:5px solid var(--gold);transition:transform .3s, box-shadow .3s}
-  .commit:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(59,10,92,.16)}
+  .commit:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(106,31,176,.16)}
   .commit span{flex:0 0 52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:linear-gradient(135deg,#f3e8fb,#fff3cd)}
-  .commit p{color:#444;line-height:1.6;font-size:.95rem}
+  .commit p{color:#222;line-height:1.6;font-size:.95rem}
   .commit-quote{max-width:760px;margin:44px auto 0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--navy)}
 
   /* ---------- Learning Beyond the Classroom ---------- */
   #beyond{background:#fff}
   .beyond{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center;max-width:1150px;margin:auto}
-  .beyond p{line-height:1.9;color:#444;margin-bottom:14px}
+  .beyond p{line-height:1.9;color:#222;margin-bottom:14px}
   .beyond-photos{position:relative;height:420px}
   .beyond-photos img{position:absolute;border-radius:18px;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.2);border:5px solid #fff;transition:transform .5s}
   .beyond-photos img:first-child{top:0;left:0;width:75%;height:72%;transform:rotate(-3deg)}
@@ -390,10 +391,93 @@
   .three-lines{display:flex;flex-direction:column;gap:4px;font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2.4vw,1.5rem);margin:10px 0 6px}
   .three-lines span:nth-child(2){color:var(--gold-light)}
 
+  /* ---------- Projector boost: keep text readable on brighter backgrounds ---------- */
+  #home .years, #home .motto, #home .hero-badge{text-shadow:0 2px 10px rgba(40,0,70,.8)}
+  #heroTitle .w{text-shadow:0 3px 14px rgba(30,0,60,.75)}
+  /* Gold words: text-shadow breaks gradient text, so use drop-shadow and a richer, more solid gold */
+  #heroTitle .gold .w{text-shadow:none;
+    background-image:linear-gradient(90deg,#ffd54a 0%,#ffe680 30%,#fff6c8 50%,#ffe680 70%,#ffd54a 100%);
+    filter:drop-shadow(0 2px 0 rgba(40,0,70,.9)) drop-shadow(0 4px 12px rgba(40,0,70,.7))}
+  body.entered #heroTitle .gold .w{filter:drop-shadow(0 2px 0 rgba(40,0,70,.9)) drop-shadow(0 4px 12px rgba(40,0,70,.7)) !important}
+  #home .years{color:#ffe680}
+  .countdown div{background:rgba(60,0,110,.45)}
+  #welcome .script, #welcome p, #programme .section-title p, .prog-thanks{text-shadow:0 2px 8px rgba(40,0,70,.4)}
+  .section-title h2{font-weight:800}
+
+  /* =========================================================
+     PROJECTOR MODE (on by default; press "P" to switch)
+     Light backgrounds + dark text everywhere, because projectors
+     cannot show light text on coloured backgrounds.
+     ========================================================= */
+  body.projector{--ink:#3c096c; --ink-2:#5a189a; --amber:#a14a00}
+  body.projector *{text-shadow:none !important}
+
+  /* Welcome screen */
+  body.projector #welcome{background:radial-gradient(circle at center,#ffffff,#f1e6ff)}
+  body.projector #welcome .script{color:var(--ink-2)}
+  body.projector #welcome .big20{background:linear-gradient(180deg,#7b2cbf,var(--ink));-webkit-background-clip:text;background-clip:text;animation:none}
+  body.projector #welcome p{color:var(--ink);opacity:1;font-weight:700;font-size:1.1rem}
+  body.projector .sparkles span{color:#b07ad8}
+
+  /* Menu bar */
+  body.projector nav{background:rgba(255,255,255,.96);box-shadow:0 3px 14px rgba(60,9,108,.15)}
+  body.projector nav .logo, body.projector nav a, body.projector .menu-btn{color:var(--ink);opacity:1;font-weight:600}
+  body.projector nav a:hover{color:var(--amber)}
+  body.projector nav a::after{background:var(--amber)}
+  @media(max-width:860px){body.projector nav ul{background:#fff}}
+
+  /* Top section: white veil over the photo, dark text */
+  body.projector #home{color:var(--ink)}
+  body.projector #home::before{background:linear-gradient(180deg,rgba(255,255,255,.88),rgba(255,255,255,.80) 50%,rgba(255,255,255,.92))}
+  body.projector #heroTitle .w{color:var(--ink)}
+  body.projector #heroTitle .gold .w{background:none !important;-webkit-background-clip:border-box;background-clip:border-box;color:var(--amber) !important;filter:none !important}
+  body.projector.entered #heroTitle .gold .w{filter:none !important;animation:wordIn 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * .16s + .5s)}
+  body.projector .flourish{background:linear-gradient(90deg,transparent,var(--ink-2),transparent);height:4px}
+  body.projector .hero-badge{color:var(--ink);border-color:var(--ink);font-weight:700}
+  body.projector #home .years{color:var(--amber)}
+  body.projector #home .motto{color:var(--ink);opacity:1;font-weight:600}
+  body.projector .countdown div{background:#f1e6ff;border:2px solid #c9a7eb;backdrop-filter:none}
+  body.projector .countdown b{color:var(--ink)}
+  body.projector .countdown small{color:var(--ink);font-weight:600}
+
+  /* Programme */
+  body.projector #programme{background:linear-gradient(160deg,#ffffff,#f4ecff);color:var(--ink)}
+  body.projector #programme .section-title h2{color:var(--ink)}
+  body.projector #programme .section-title p{color:var(--amber);font-weight:600}
+  body.projector .day{background:#fff;border:2px solid #d9c2f0;backdrop-filter:none;box-shadow:0 6px 18px rgba(60,9,108,.1)}
+  body.projector .day:hover{background:#fff}
+  body.projector .day-date{background:#f1e6ff}
+  body.projector .day-info h4{color:var(--ink)}
+  body.projector .day-info p{color:#2e2e2e;opacity:1}
+  body.projector .day.main{background:linear-gradient(135deg,#fff8e1,#ffe9ef);border:3px solid var(--gold)}
+  body.projector .day.main h4{color:var(--amber)}
+  body.projector .day.past{opacity:1}
+  body.projector .day.past .day-badge{background:#e7dbf5;color:var(--ink)}
+  body.projector .prog-thanks{color:var(--ink-2)}
+  body.projector .fee.total{background:#f1e6ff;color:var(--ink);border:2px solid #c9a7eb}
+  body.projector .fee.total b{color:var(--ink)}
+  body.projector .copy-btn{background:var(--gold);color:var(--ink)}
+
+  /* Numbers band */
+  body.projector #stats{background:linear-gradient(135deg,#f4ecff,#fff8e1);color:var(--ink)}
+  body.projector .stat b{color:var(--ink)}
+  body.projector .stat span{color:#2e2e2e;opacity:1;font-weight:600}
+
+  /* Purple pills with white text */
+  body.projector .places span{background:#f1e6ff;color:var(--ink);border:1px solid #c9a7eb}
+
+  /* Thank you + footer */
+  body.projector #thanks{background:linear-gradient(135deg,#f4ecff,#fff8e1);color:var(--ink)}
+  body.projector #thanks h2{color:var(--ink)}
+  body.projector .three-lines span:nth-child(2){color:var(--amber)}
+  body.projector #thanks .script{color:var(--ink-2)}
+  body.projector #thanks p{opacity:1;color:#2e2e2e}
+  body.projector footer{background:#f1e6ff;color:var(--ink);font-weight:600}
+
   #confetti{position:fixed;inset:0;pointer-events:none;z-index:1001}
 </style>
 </head>
-<body>
+<body class="projector">
 
 <canvas id="confetti"></canvas>
 
@@ -540,7 +624,7 @@
     <div class="commit reveal"><span>🎨</span><p>Recognising and nurturing the individual talents and abilities of every child.</p></div>
     <div class="commit reveal"><span>🧩</span><p>Encouraging curiosity, teamwork, innovation and problem-solving.</p></div>
     <div class="commit reveal"><span>💜</span><p>Promoting good character, compassion and respect for diversity.</p></div>
-    <div class="commit reveal"><span>🇳🇬</span><p>Preparing pupils to become responsible citizens and productive members of society.</p></div>
+    <div class="commit reveal"><span>🌍</span><p>Preparing pupils to become responsible citizens and productive members of society.</p></div>
   </div>
   <p class="commit-quote reveal">“At Jublad, we are not just educating children; we are helping to shape the individuals they will become.”</p>
 </section>
@@ -632,10 +716,10 @@
 <section id="messages">
   <div class="section-title reveal"><h2>Words From Our Family</h2><p>Parents, alumni and staff share their love</p><div class="line"></div></div>
   <div class="slider" id="slider">
-    <div class="msg active"><img src="images/person-1.jpg" alt="" data-ph="person-1.jpg"><blockquote>“This school has been a second home to my children. The teachers truly care, and it shows in everything they do.”</blockquote><cite>A Proud Parent</cite></div>
-    <div class="msg"><img src="images/person-2.jpg" alt="" data-ph="person-2.jpg"><blockquote>“Everything I am today started here. Thank you for believing in me before I believed in myself.”</blockquote><cite>Alumnus, Class of 2010</cite></div>
-    <div class="msg"><img src="images/person-3.jpg" alt="" data-ph="person-3.jpg"><blockquote>“Teaching here for over a decade has been the joy of my life. Watching our pupils grow is the greatest reward.”</blockquote><cite>A Long-Serving Teacher</cite></div>
-    <div class="msg"><img src="images/person-4.jpg" alt="" data-ph="person-4.jpg"><blockquote>“Happy 20th anniversary! We are so grateful to be part of this wonderful school family.”</blockquote><cite>The Parents' Association</cite></div>
+    <div class="msg active"><div class="msg-ico" aria-hidden="true">👪</div><blockquote>“This school has been a second home to my children. The teachers truly care, and it shows in everything they do.”</blockquote><cite>A Proud Parent</cite></div>
+    <div class="msg"><div class="msg-ico" aria-hidden="true">🎓</div><blockquote>“Everything I am today started here. Thank you for believing in me before I believed in myself.”</blockquote><cite>Alumnus, Class of 2010</cite></div>
+    <div class="msg"><div class="msg-ico" aria-hidden="true">👩‍🏫</div><blockquote>“Teaching here for over a decade has been the joy of my life. Watching our pupils grow is the greatest reward.”</blockquote><cite>A Long-Serving Teacher</cite></div>
+    <div class="msg"><div class="msg-ico" aria-hidden="true">🤝</div><blockquote>“Happy 20th anniversary! We are so grateful to be part of this wonderful school family.”</blockquote><cite>The Parents' Association</cite></div>
   </div>
   <div class="dots" id="dots"></div>
 </section>
@@ -769,6 +853,11 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     else prompt('Account number:', num);
   };
 })();
+
+/* ---------- Projector mode toggle: press P ---------- */
+addEventListener('keydown', e => {
+  if ((e.key === 'p' || e.key === 'P') && !e.ctrlKey && !e.metaKey && !e.altKey) document.body.classList.toggle('projector');
+});
 
 /* ---------- Lightbox ---------- */
 const lb = document.getElementById('lightbox');
